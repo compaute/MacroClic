@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MacroClic</string>
+    <string name="service_desc">MacroClic simule des appuis et des glissés aux endroits que tu places à l\'écran. Il ne lit pas le contenu des applis.</string>
+</resources>
